@@ -91,7 +91,7 @@ Each decision is credited to the court that gave it. Lexifina’s own commits ar
 
 ## Sources
 
-The sources named under “About this collection”; each file names its own in its front matter.
+The sources named under “About this collection”.
 
 ## Licence
 
